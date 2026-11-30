@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Matt Harmer - Web & App Developer" width="100%" />
-  
+  <img src="./header.svg" alt="Matt Harmer - Web & App Developer" width="100%" />
+
   <br /><br />
 
   <p>
-    <a href="https://linkedin.com"><strong>🔗 LinkedIn</strong></a>
+    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG"><strong>🔗 LinkedIn</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="https://liquiddegree.com"><strong>🌐 Liquid Degree</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="https://cocktailharvest.com.au"><strong>🍸 Cocktail Harvest</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="https://github.com"><strong>📂 Case Studies</strong></a>
+    <a href="https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO"><strong>📂 Case Studies</strong></a>
   </p>
 </div>
 
@@ -25,7 +25,7 @@
 ---
 
 ### 🚀 What I Ship
-*Production source code stays in private repositories—check out my **[Case Studies](https://github.com)** repo for architecture breakdowns, or ask me for a live walkthrough in an interview.*
+*Production source code stays in private repositories—check out my **[Case Studies](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)** repo for architecture breakdowns, or ask me for a live walkthrough in an interview.*
 
 | Project | Platform & Stack | Status / Highlights |
 | :--- | :--- | :--- |
@@ -33,12 +33,12 @@
 | **[Cocktail Harvest](https://cocktailharvest.com.au)** | Laravel • PHP • Stripe | Live e-commerce & hospitality web app with Stripe payments |
 | **[Keptgrid](https://keptgrid.app)** | Flutter • Firebase | Habit tracker published on **iOS** and **Google Play** |
 | **Yum Eats & Liquid Degree App** | Flutter • Firebase | Mobile apps in **Google Play** internal testing |
-| **Lakeside Shift Assistant** | Claude Project • Web App | Live on-shift hospitality operations tool ([Case Study](https://github.com)) |
+| **Lakeside Shift Assistant** | Claude Project • Web App | Live on-shift hospitality operations tool ([Case Study](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)) |
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Matt Harmer Tech Stack" width="100%" />
+  <img src="./tech-stack.svg" alt="Matt Harmer Tech Stack" width="100%" />
 </div>
