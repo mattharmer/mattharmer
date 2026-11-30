@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" alt="Matt Harmer - Web & App Developer" width="100%" />
+  <img src="https://githubusercontent.com" alt="Matt Harmer - Web & App Developer" width="100%" />
   
   <br /><br />
 
@@ -40,6 +40,5 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="./tech-stack.svg" alt="Matt Harmer Tech Stack" width="100%" />
+  <img src="https://githubusercontent.com" alt="Matt Harmer Tech Stack" width="100%" />
 </div>
-
