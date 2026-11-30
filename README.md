@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Matt%20Harmer&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Web%20%26%20App%20Developer&descAlignY=58&descSize=20" alt="Matt Harmer - Web & App Developer" width="100%" />
+# 👋 Hi, I'm Matt Harmer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=620&lines=Web+%26+App+Developer;Laravel+%7C+Astro+%7C+Flutter;Shipping+production+apps+since+2014;Open+to+IT+support+%26+junior+dev+roles" alt="Typing animation" />
+### Web & App Developer
+
+**Laravel** • **Astro** • **Flutter** • **Firebase**
+
+*Shipping production web and mobile apps since 2014*
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt-harmer-me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG)
 [![Liquid Degree](https://img.shields.io/badge/Liquid%20Degree-0f172a?style=for-the-badge&logo=astro&logoColor=white)](https://liquiddegree.com)
 [![Cocktail Harvest](https://img.shields.io/badge/Cocktail%20Harvest-e11d48?style=for-the-badge&logo=laravel&logoColor=white)](https://cocktailharvest.com.au)
-[![Case Studies](https://img.shields.io/badge/Case%20Studies-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mattharmer/case-studies)
+[![Case Studies](https://img.shields.io/badge/Case%20Studies-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)
 
 ![Location](https://img.shields.io/badge/📍_Lake_Macquarie,_NSW-6366f1?style=flat-square)
 ![Status](https://img.shields.io/badge/Open_to_day--hours_roles-22c55e?style=flat-square)
@@ -92,6 +96,6 @@ I'm looking for a day-hours role where I can combine **technical skills with a h
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=100&section=footer" width="100%" alt="" />
+✨ *Thanks for stopping by. Always happy to chat about tech, hospitality or both.* ✨
 
 </div>
