@@ -4,15 +4,13 @@
   <br /><br />
 
   <p>
-    <a href="https://linkedin.com">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-    <a href="https://liquiddegree.com">
-      <img src="https://shields.io" alt="Liquid Degree" />
-    </a>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Case Studies" />
-    </a>
+    <a href="https://linkedin.com"><strong>🔗 LinkedIn</strong></a>
+    &nbsp;&nbsp;•&nbsp;&nbsp;
+    <a href="https://liquiddegree.com"><strong>🌐 Liquid Degree</strong></a>
+    &nbsp;&nbsp;•&nbsp;&nbsp;
+    <a href="https://cocktailharvest.com.au"><strong>🍸 Cocktail Harvest</strong></a>
+    &nbsp;&nbsp;•&nbsp;&nbsp;
+    <a href="https://github.com"><strong>📂 Case Studies</strong></a>
   </p>
 </div>
 
@@ -41,28 +39,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Frameworks**  
-![Flutter](https://shields.io)
-![Dart](https://shields.io)
-![Laravel](https://shields.io)
-![PHP](https://shields.io)
-![Astro](https://shields.io)
-
-**Backend, DevOps & Payments**  
-![Firebase](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Codemagic](https://shields.io)
-![Stripe](https://shields.io)
-![RevenueCat](https://shields.io)
-
-**Hardware & Embedded**  
-![ESP32](https://shields.io)
-![KiCad](https://shields.io)
-
----
-
-### 📊 GitHub Activity
 <div align="center">
-  <img height="170em" src="https://vercel.app" alt="Matt Harmer's GitHub Stats" />
-  <img height="170em" src="https://vercel.app" alt="Top Languages" />
+  <img src="./tech-stack.svg" alt="Matt Harmer Tech Stack" width="100%" />
 </div>
+
