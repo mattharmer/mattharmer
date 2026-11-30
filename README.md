@@ -13,6 +13,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt-harmer-me/)
 [![Liquid Degree](https://img.shields.io/badge/Liquid%20Degree-0f172a?style=for-the-badge&logo=astro&logoColor=white)](https://liquiddegree.com)
 [![Cocktail Harvest](https://img.shields.io/badge/Cocktail%20Harvest-e11d48?style=for-the-badge&logo=laravel&logoColor=white)](https://cocktailharvest.com.au)
+[![Yum Eats](https://img.shields.io/badge/Yum%20Eats-f97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yumeats.app/)
 [![Case Studies](https://img.shields.io/badge/Case%20Studies-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mattharmer/case-studies)
 
 ![Location](https://img.shields.io/badge/📍_Lake_Macquarie,_NSW-6366f1?style=flat-square)
@@ -44,7 +45,7 @@
 | <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree" /> | **[Liquid Degree](https://liquiddegree.com)** | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) | Live web platform with automated deployment pipelines |
 | <img src="./img/logo_ch.png" width="56" alt="Cocktail Harvest" /> | **[Cocktail Harvest](https://cocktailharvest.com.au)** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) | Live e-commerce and hospitality web app with Stripe payments |
 | <img src="./img/logo-keptgrid.png" width="56" alt="Keptgrid" /> | **[Keptgrid](https://keptgrid.app)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Habit tracker published on **iOS** and **Google Play** |
-| <img src="./img/YumEats-icon-1024.png" width="56" alt="Yum Eats" /> <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree App" /> | **Yum Eats & Liquid Degree App** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Mobile apps in **Google Play** internal testing |
+| <img src="./img/YumEats-icon-1024.png" width="56" alt="Yum Eats" /> <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree App" /> | **[Yum Eats](https://yumeats.app/) & [Liquid Degree](https:/liqduidegree.com)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Mobile apps in **Google Play** internal testing |
 | 🍹 | **Lakeside Shift Assistant** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Web App](https://img.shields.io/badge/Web_App-0f172a?style=flat-square&logo=googlechrome&logoColor=white) | Live on-shift hospitality operations tool ([Case Study](https://github.com/mattharmer/case-studies)) |
 
 ---
@@ -110,7 +111,7 @@ I'm looking for a day-hours role where I can combine **technical skills with a h
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/)
 - 📂 [Case Studies](https://github.com/mattharmer/case-studies)
-- 🌐 [Liquid Degree](https://liquiddegree.com) · 🍸 [Cocktail Harvest](https://cocktailharvest.com.au)
+- 🌐 - 🌐 [Liquid Degree](https://liquiddegree.com) · 🍸 [Cocktail Harvest](https://cocktailharvest.com.au) · 🍔 [Yum Eats](https://yumeats.app/)
 
 <div align="center">
 
