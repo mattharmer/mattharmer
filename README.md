@@ -110,10 +110,10 @@ I'm looking for a day-hours role where I can combine **technical skills with a h
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/)
 - 📂 [Case Studies](https://github.com/mattharmer/case-studies)
-- 🌐 - 🌐 [Liquid Degree](https://liquiddegree.com) · 🍸 [Cocktail Harvest](https://cocktailharvest.com.au) · 🍔 [Yum Eats](https://yumeats.app/)
+- 🌐 [Liquid Degree](https://liquiddegree.com) · 🍸 [Cocktail Harvest](https://cocktailharvest.com.au) · 🍔 [Yum Eats](https://yumeats.app/)
 
 <div align="center">
 
-✨ *Thanks for stopping by. Always happy to chat about tech, hospitality or both.* ✨
+✨ *Thanks for stopping by.* ✨
 
 </div>
