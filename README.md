@@ -1,31 +1,67 @@
-# Hi, I'm Matt Harmer
+<div align="center">
+  <h1>Hi, I'm Matt Harmer 👋</h1>
+  <h3>Web & App Developer • IT Support & Hospitality Tech • Lake Macquarie, NSW</h3>
+  
+  <p>
+    <a href="https://linkedin.com">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+    <a href="https://liquiddegree.com">
+      <img src="https://shields.io" alt="Liquid Degree" />
+    </a>
+    <a href="https://github.com">
+      <img src="https://shields.io" alt="Case Studies" />
+    </a>
+  </p>
+</div>
 
-IT and web/app developer in **Lake Macquarie, NSW**. I have worked in hospitality operations, ran **Netlink Computers** (repairs, PC builds and networks) from 2008 to 2013, and have been doing web and app work since 2014.
+---
 
-I'm looking for a day-hours role in IT support, service desk, hospitality tech, junior development, or client-facing technology work.
+### 🧑‍💻 About Me
+- 📍 Based in **Lake Macquarie, NSW** — open to day-hours roles in **IT support, service desk, hospitality tech, junior development, or client-facing tech**.
+- 🛠️ Ran **Netlink Computers** (2008–2013) handling hardware repairs, custom PC builds, and networking, combined with hands-on hospitality operations experience.
+- 💻 Building and shipping production web and mobile apps since **2014**.
+- 🤖 I use AI-assisted development workflows to move fast, reviewing and testing all code before it ships.
 
-## What I ship
+---
 
-- [liquiddegree.com](https://liquiddegree.com) — live Astro site with CI/CD
-- [cocktailharvest.com.au](https://cocktailharvest.com.au) — live Laravel site with Stripe
-- **Yum Eats** and the **Liquid Degree** app — Flutter/Firebase apps in Google Play internal testing
-- [keptgrid.app](https://keptgrid.app) — habit tracker on iOS and Google Play
+### 🚀 What I Ship
+*Production source code stays in private repositories—check out my **[Case Studies](https://github.com)** repo for architecture breakdowns, or ask me for a live walkthrough in an interview.*
 
-## Case studies
+| Project | Platform & Stack | Status / Highlights |
+| :--- | :--- | :--- |
+| **[Liquid Degree](https://liquiddegree.com)** | Astro • CI/CD | Live web platform with automated deployment pipelines |
+| **[Cocktail Harvest](https://cocktailharvest.com.au)** | Laravel • PHP • Stripe | Live e-commerce & hospitality web app with Stripe payments |
+| **[Keptgrid](https://keptgrid.app)** | Flutter • Firebase | Habit tracker published on **iOS** and **Google Play** |
+| **Yum Eats & Liquid Degree App** | Flutter • Firebase | Mobile apps in **Google Play** internal testing |
+| **Lakeside Shift Assistant** | Claude Project • Web App | Live on-shift hospitality operations tool ([Case Study](https://github.com)) |
 
-- [Lakeside Shift Assistant](https://github.com/mattharmer/lakeside-shift-assistant) — Claude Project and on-shift app ([live demo](https://mattharmer.github.io/lakeside-shift-assistant/))
+---
 
-Product source for the live shops and apps stays in private repositories. I'm happy to walk through architecture and demos in an interview.
+### 🛠️ Tech Stack & Tools
 
-## Stack
+**Languages & Frameworks**  
+![Flutter](https://shields.io)
+![Dart](https://shields.io)
+![Laravel](https://shields.io)
+![PHP](https://shields.io)
+![Astro](https://shields.io)
 
-Flutter · Dart · Firebase · Laravel · PHP · Astro · GitHub Actions · Codemagic · RevenueCat · Stripe · KiCad · ESP32
+**Backend, DevOps & Payments**  
+![Firebase](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Codemagic](https://shields.io)
+![Stripe](https://shields.io)
+![RevenueCat](https://shields.io)
 
-I use AI-assisted development, and I review the output before it ships.
+**Hardware & Embedded**  
+![ESP32](https://shields.io)
+![KiCad](https://shields.io)
 
-## Links
+---
 
-- [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/)
-- [liquiddegree.com](https://liquiddegree.com)
-- [cocktailharvest.com.au](https://cocktailharvest.com.au)
-- [Case studies](https://github.com/mattharmer/case-studies)
+### 📊 GitHub Activity
+<div align="center">
+  <img height="170em" src="https://vercel.app" alt="Matt Harmer's GitHub Stats" />
+  <img height="170em" src="https://vercel.app" alt="Top Languages" />
+</div>
