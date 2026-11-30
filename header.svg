@@ -1,0 +1,59 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0F2942"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Grid -->
+  <rect width="850" height="220" rx="14" fill="url(#bg-grad)"/>
+  <rect width="850" height="220" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="848" height="218" rx="13" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Decorative Accent Glows -->
+  <circle cx="760" cy="45" r="95" fill="#38BDF8" fill-opacity="0.08"/>
+  <circle cx="800" cy="180" r="70" fill="#34D399" fill-opacity="0.07"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="45" y="42" width="64" height="4" rx="2" fill="url(#accent-line)"/>
+
+  <!-- Main Name -->
+  <text x="45" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    Matt Harmer
+  </text>
+
+  <!-- Subtitle / Role -->
+  <text x="45" y="128" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    Web &amp; App Developer  •  IT Support &amp; Hospitality Tech
+  </text>
+
+  <!-- Location & Availability Pill -->
+  <rect x="45" y="152" width="385" height="32" rx="16" fill="#1F2937" stroke="#374151" stroke-width="1"/>
+  <circle cx="65" cy="168" r="5" fill="#34D399"/>
+  <text x="78" y="173" fill="#E5E7EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">
+    Lake Macquarie, NSW  •  Open to Day-Hours Roles
+  </text>
+
+  <!-- Right Side Terminal Code Graphic -->
+  <g transform="translate(565, 48)">
+    <rect width="240" height="124" rx="10" fill="#090D16" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="18" cy="16" r="4.5" fill="#EF4444"/>
+    <circle cx="33" cy="16" r="4.5" fill="#F59E0B"/>
+    <circle cx="48" cy="16" r="4.5" fill="#10B981"/>
+    <line x1="0" y1="30" x2="240" y2="30" stroke="#1F2937" stroke-width="1"/>
+    <text x="16" y="52" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">$ matt --stack</text>
+    <text x="16" y="74" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">&gt; Flutter • Laravel • Astro</text>
+    <text x="16" y="94" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">&gt; Firebase • Stripe • ESP32</text>
+    <text x="16" y="112" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">✔ Shipping since 2014</text>
+  </g>
+</svg>
