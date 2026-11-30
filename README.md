@@ -10,10 +10,10 @@
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt-harmer-me/)
 [![Liquid Degree](https://img.shields.io/badge/Liquid%20Degree-0f172a?style=for-the-badge&logo=astro&logoColor=white)](https://liquiddegree.com)
 [![Cocktail Harvest](https://img.shields.io/badge/Cocktail%20Harvest-e11d48?style=for-the-badge&logo=laravel&logoColor=white)](https://cocktailharvest.com.au)
-[![Case Studies](https://img.shields.io/badge/Case%20Studies-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)
+[![Case Studies](https://img.shields.io/badge/Case%20Studies-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mattharmer/case-studies)
 
 ![Location](https://img.shields.io/badge/📍_Lake_Macquarie,_NSW-6366f1?style=flat-square)
 ![Status](https://img.shields.io/badge/Open_to_day--hours_roles-22c55e?style=flat-square)
@@ -36,7 +36,7 @@
 
 ## 🚀 What I Ship
 
-> 🔒 Production source code stays in private repositories. See my **[Case Studies](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)** repo for architecture breakdowns, or ask me for a live walkthrough.
+> 🔒 Production source code stays in private repositories. See my **[Case Studies](https://github.com/mattharmer/case-studies)** repo for architecture breakdowns, or ask me for a live walkthrough.
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
