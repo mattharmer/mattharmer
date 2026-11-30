@@ -1,7 +1,8 @@
 <div align="center">
-  <h1>Hi, I'm Matt Harmer 👋</h1>
-  <h3>Web & App Developer • IT Support & Hospitality Tech • Lake Macquarie, NSW</h3>
+  <img src="./header.svg" alt="Matt Harmer - Web & App Developer" width="100%" />
   
+  <br /><br />
+
   <p>
     <a href="https://linkedin.com">
       <img src="https://shields.io" alt="LinkedIn" />
