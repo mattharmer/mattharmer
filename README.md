@@ -4,7 +4,7 @@
 
 ### Web & App Developer
 
-**Laravel** • **Astro** • **Flutter** • **Firebase**
+**Laravel** • **Astro** • **Flutter** • **Firebase** • **RevenueCat**
 
 *Shipping production web and mobile apps since 2014*
 
@@ -30,6 +30,7 @@
 - 📍 Based in **Lake Macquarie, NSW**, open to day-hours roles in **IT support, service desk, hospitality tech, junior development, or client-facing tech**
 - 🛠️ Ran **Netlink Computers** (2008–2013): hardware repairs, custom PC builds and networking, alongside hands-on hospitality operations
 - 💻 Building and shipping production web and mobile apps since **2014**
+- 💳 Experienced with in-app purchases and subscriptions via **RevenueCat**, and web payments via **Stripe**
 - 🤖 I use AI-assisted development workflows to move fast, reviewing and testing all code before it ships
 
 ---
@@ -38,13 +39,13 @@
 
 > 🔒 Production source code stays in private repositories. See my **[Case Studies](https://github.com/mattharmer/case-studies)** repo for architecture breakdowns, or ask me for a live walkthrough.
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| 🌐 **[Liquid Degree](https://liquiddegree.com)** | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) | Live web platform with automated deployment pipelines |
-| 🍸 **[Cocktail Harvest](https://cocktailharvest.com.au)** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) | Live e-commerce and hospitality web app with Stripe payments |
-| ✅ **[Keptgrid](https://keptgrid.app)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | Habit tracker published on **iOS** and **Google Play** |
-| 📱 **Yum Eats & Liquid Degree App** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | Mobile apps in **Google Play** internal testing |
-| 🍹 **Lakeside Shift Assistant** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Web App](https://img.shields.io/badge/Web_App-0f172a?style=flat-square&logo=googlechrome&logoColor=white) | Live on-shift hospitality operations tool ([Case Study](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)) |
+| | Project | Stack | Highlights |
+| :---: | :--- | :--- | :--- |
+| <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree" /> | **[Liquid Degree](https://liquiddegree.com)** | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) | Live web platform with automated deployment pipelines |
+| 🍸 | **[Cocktail Harvest](https://cocktailharvest.com.au)** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) | Live e-commerce and hospitality web app with Stripe payments |
+| <img src="./img/logo-keptgrid.png" width="56" alt="Keptgrid" /> | **[Keptgrid](https://keptgrid.app)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Habit tracker published on **iOS** and **Google Play** |
+| <img src="./img/YumEats-icon-1024.png" width="56" alt="Yum Eats" /> <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree App" /> | **Yum Eats & Liquid Degree App** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Mobile apps in **Google Play** internal testing |
+| 🍹 | **Lakeside Shift Assistant** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Web App](https://img.shields.io/badge/Web_App-0f172a?style=flat-square&logo=googlechrome&logoColor=white) | Live on-shift hospitality operations tool ([Case Study](https://github.com/mattharmer/case-studies)) |
 
 ---
 
@@ -65,12 +66,13 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)
-![iOS](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)
+![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
 
 **Backend, Payments & DevOps**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=for-the-badge&logo=revenuecat&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -86,12 +88,28 @@
 
 ---
 
+## 🗂️ Earlier Client Work
+
+<details>
+<summary><b>Click to see a selection of a some past websites, many more created, this is just a few</b></summary>
+
+<br />
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="./img/crazedance_website.png" alt="Crazedance website" width="100%" /><br /><sub><b>Crazedance</b></sub> | <img src="./img/johnmair_website.png" alt="John Mair website" width="100%" /><br /><sub><b>John Mair</b></sub> | <img src="./img/tatts_website.png" alt="Tatts website" width="100%" /><br /><sub><b>Tatts</b></sub> |
+| <img src="./img/texasangus_website.png" alt="Texas Angus website" width="100%" /><br /><sub><b>Texas Angus</b></sub> | <img src="./img/website_liberty.png" alt="Liberty website" width="100%" /><br /><sub><b>Liberty</b></sub> | <img src="./img/website_senator.png" alt="Senator website" width="100%" /><br /><sub><b>Senator</b></sub> |
+
+</details>
+
+---
+
 ## 🤝 Let's Connect
 
 I'm looking for a day-hours role where I can combine **technical skills with a hospitality and client-facing background**.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG)
-- 📂 [Case Studies](https://github.com/YOUR_USERNAME/CASE_STUDIES_REPO)
+- 💼 [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/)
+- 📂 [Case Studies](https://github.com/mattharmer/case-studies)
 - 🌐 [Liquid Degree](https://liquiddegree.com) · 🍸 [Cocktail Harvest](https://cocktailharvest.com.au)
 
 <div align="center">
