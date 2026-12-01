@@ -41,6 +41,7 @@
 > 🔒 Production source code stays in private repositories. See my **[Case Studies](https://github.com/mattharmer/case-studies)** repo for architecture breakdowns, or ask me for a live walkthrough.
 
 | | Project | Stack | Highlights |
+| :---: | :--- | :--- | :--- |
 | <img src="./img/logo_ch.png" width="56" alt="Cocktail Harvest" /> | **[Cocktail Harvest](https://cocktailharvest.com.au)** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) | Live e-commerce and hospitality web app with Stripe payments |
 | <img src="./img/logo-keptgrid.png" width="56" alt="Keptgrid" /> | **[Keptgrid](https://keptgrid.app)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Habit tracker published on **iOS** and **Google Play** |
 | <img src="./img/YumEats-icon-1024.png" width="56" alt="Yum Eats" /> <img src="./img/ld-icon-1024.png" width="56" alt="Liquid Degree App" /> | **[Yum Eats](https://yumeats.app/) & [Liquid Degree](https://liquiddegree.com)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white) | Mobile apps in **Google Play** internal testing |
@@ -96,7 +97,7 @@
 
 | | | |
 | :---: | :---: | :---: |
-<img src="./img/crazedance_website.png" alt="Crazedance website" width="100%" /><br /><sub><b>Crazedance</b></sub> | <img src="./img/johnmair_website.png" alt="John Mair website" width="100%" /><br /><sub><b>John Mair</b></sub> | <img src="./img/tatts_website.png" alt="Tatts website" width="100%" /><br /><sub><b>Tatts</b></sub> |
+| <img src="./img/crazedance_website.png" alt="Crazedance website" width="100%" /><br /><sub><b>Crazedance</b></sub> | <img src="./img/johnmair_website.png" alt="John Mair website" width="100%" /><br /><sub><b>John Mair</b></sub> | <img src="./img/tatts_website.png" alt="Tatts website" width="100%" /><br /><sub><b>Tatts</b></sub> |
 | <img src="./img/texasangus_website.png" alt="Texas Angus website" width="100%" /><br /><sub><b>Texas Angus</b></sub> | <img src="./img/website_liberty.png" alt="Liberty website" width="100%" /><br /><sub><b>Liberty</b></sub> | <img src="./img/website_senator.png" alt="Senator website" width="100%" /><br /><sub><b>Senator</b></sub> |
 
 </details>
