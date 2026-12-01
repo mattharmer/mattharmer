@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/a860e362-7fc5-4c28-9899-56e071ee06fb
-
 <div align="center">
 
 # 👋 Hi, I'm Matt Harmer
@@ -103,7 +99,8 @@ https://github.com/user-attachments/assets/a860e362-7fc5-4c28-9899-56e071ee06fb
 | :---: | :---: | :---: |
 
 
-| https://github.com/user-attachments/assets/35f4f322-5fdb-4580-8614-f37f461511bf | <img src="./img/crazedance_website.png" alt="Crazedance website" width="100%" /><br /><sub><b>Crazedance</b></sub> | <img src="./img/johnmair_website.png" alt="John Mair website" width="100%" /><br /><sub><b>John Mair</b></sub> | <img src="./img/tatts_website.png" alt="Tatts website" width="100%" /><br /><sub><b>Tatts</b></sub> |
+https://github.com/user-attachments/assets/35f4f322-5fdb-4580-8614-f37f461511bf
+<img src="./img/crazedance_website.png" alt="Crazedance website" width="100%" /><br /><sub><b>Crazedance</b></sub> | <img src="./img/johnmair_website.png" alt="John Mair website" width="100%" /><br /><sub><b>John Mair</b></sub> | <img src="./img/tatts_website.png" alt="Tatts website" width="100%" /><br /><sub><b>Tatts</b></sub> |
 | <img src="./img/texasangus_website.png" alt="Texas Angus website" width="100%" /><br /><sub><b>Texas Angus</b></sub> | <img src="./img/website_liberty.png" alt="Liberty website" width="100%" /><br /><sub><b>Liberty</b></sub> | <img src="./img/website_senator.png" alt="Senator website" width="100%" /><br /><sub><b>Senator</b></sub> |
 
 </details>
