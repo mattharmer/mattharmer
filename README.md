@@ -106,7 +106,11 @@
 
 ## 🎓 Certifications & Training
 
-- 📘 **Atlassian University:** [Get the most out of Jira Service Management](https://learning.atlassian.com/path/get-the-most-out-of-jira-service-management) (learning path completed Dec 2026)
+- 📘 **Atlassian University:** [Get the most out of Jira Service Management](https://learning.atlassian.com/path/get-the-most-out-of-jira-service-management) (learning path, completed Dec 2026)
+- 📗 **Atlassian University:** [Adopt ITSM practices to deliver exceptional service](https://learning.atlassian.com/path/itsm-principles-and-practices) (learning path, completed Dec 2026)
+
+![Jira Service Management](https://img.shields.io/badge/Jira_Service_Management-0052CC?style=for-the-badge&logo=jirasoftware&logoColor=white)
+![ITSM](https://img.shields.io/badge/ITSM-Fundamentals-1f2937?style=for-the-badge)
 
 ---
 
