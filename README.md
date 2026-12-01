@@ -104,6 +104,12 @@
 
 ---
 
+## 🎓 Certifications & Training
+
+- 📘 **Atlassian University:** [Get the most out of Jira Service Management](https://learning.atlassian.com/path/get-the-most-out-of-jira-service-management) (learning path completed Dec 2026)
+
+---
+
 ## 🤝 Let's Connect
 
 I'm looking for a day-hours role where I can combine **technical skills with a hospitality and client-facing background**.
